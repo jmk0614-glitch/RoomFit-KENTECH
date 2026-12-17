@@ -48,9 +48,9 @@ Room dimensions and furniture sizes are estimates. Canvas-based rendering has li
 
 The website can be deployed on Vercel as a static website. Select the GitHub repository, use the `Other` framework preset and leave the build command empty.
 
-Repository: [GitHub repository URL]
+Repository: https://github.com/jmk0614-glitch/RoomFit-KENTECH
 
-Deployed service: [Vercel deployment URL]
+Deployed service: https://roomfit-kentech.vercel.app/
 
 ## Reports
 
